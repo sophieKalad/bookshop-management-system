@@ -1,6 +1,6 @@
 # Inventory management for an online bookshop
 
-*Team project · Database systems · MySQL, Node.js and Express*
+*MySQL · Node.js · Express · Team project*
 
 I worked on the SQL triggers, stored procedures, and admin tools for managing books and publishers. The key inventory problem was deciding when to request more copies and when to count them as available.
 
