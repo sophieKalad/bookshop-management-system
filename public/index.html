@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOOKSHOP — Order Processing System (Fall 2026)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="brand" onclick="goHome()">BOOKSHOP</div>
+    <div id="navLinks" class="nav-links hidden">
+      <button id="navAdminBtn" class="nav-link hidden" onclick="showView('admin')">ADMIN</button>
+      <button class="nav-link" onclick="showView('home')">CATALOG</button>
+      <button class="nav-link" onclick="showView('profile')">PROFILE</button>
+      <button id="navOrdersBtn" class="nav-link hidden" onclick="showView('orders')">MY ORDERS</button>
+      <button id="navCartBtn" class="nav-link hidden" onclick="showView('cart')">CART <span id="cartBadge" class="cart-badge">0</span></button>
+      <button class="nav-link" style="color:#dc2626;" onclick="logout()">LOGOUT</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div id="toast" class="toast" role="status" aria-live="polite" title="Click to dismiss"></div>
+
+    <!-- LOGIN VIEW -->
+    <div id="view-login" class="card auth-card">
+      <h2 style="text-align:center;margin-top:0;">Login</h2>
+      <p style="text-align:center;color:#64748b;font-size:13px;">Sign in to your bookstore account<br/>Demo Admin: <b>admin / admin123</b> | Customer: <b>marc / marc123</b></p>
+      <div class="stack">
+        <input id="loginUser" placeholder="Username *" />
+        <input id="loginPass" type="password" placeholder="Password *" />
+        <button class="btn" onclick="login()">LOGIN</button>
+      </div>
+      <p style="text-align:center;font-size:13px;margin-top:14px;">
+        Don't have an account? <a href="#" onclick="showView('register');return false;">Register here</a>
+      </p>
+    </div>
+
+    <!-- REGISTER VIEW -->
+    <div id="view-register" class="card auth-card hidden">
+      <h2 style="text-align:center;margin-top:0;">Create Customer Account</h2>
+      <div class="stack">
+        <input id="regUser" placeholder="Username *" />
+        <input id="regPass" type="password" placeholder="Password (min 6 chars) *" />
+        <input id="regFirst" placeholder="First Name *" />
+        <input id="regLast" placeholder="Last Name *" />
+        <input id="regEmail" type="email" placeholder="Email Address *" />
+        <input id="regPhone" placeholder="Phone Number *" />
+        <input id="regAddress" placeholder="Shipping Address *" />
+        <button class="btn" onclick="signup()">REGISTER</button>
+      </div>
+      <p style="text-align:center;font-size:13px;margin-top:14px;">
+        Already registered? <a href="#" onclick="showView('login');return false;">Back to Login</a>
+      </p>
+    </div>
+
+    <!-- HOME / SEARCH VIEW -->
+    <div id="view-home" class="hidden">
+      <div class="hero">
+        <h1>Discover Your Next Favorite Book Here.</h1>
+        <p>Explore our curated collection across Science, Art, Religion, History, and Geography.</p>
+        <div class="search-bar">
+          <select id="searchField" style="max-width:180px;">
+            <option value="title">Title</option>
+            <option value="isbn">ISBN</option>
+            <option value="author">Author</option>
+            <option value="publisher">Publisher</option>
+            <option value="category">Category</option>
+            <option value="year">Publication Year</option>
+            <option value="price">Max Price</option>
+          </select>
+          <input id="searchQuery" placeholder="Search by title, ISBN, author, or publisher..." />
+          <button class="btn" onclick="searchBooks()">SEARCH</button>
+          <button class="btn btn-secondary" onclick="resetSearch()">RESET</button>
+        </div>
+        <div class="cat-pills">
+          <button class="pill active" onclick="filterCategory('', this)">All Categories</button>
+          <button class="pill" onclick="filterCategory('Science', this)">Science</button>
+          <button class="pill" onclick="filterCategory('Art', this)">Art</button>
+          <button class="pill" onclick="filterCategory('Religion', this)">Religion</button>
+          <button class="pill" onclick="filterCategory('History', this)">History</button>
+          <button class="pill" onclick="filterCategory('Geography', this)">Geography</button>
+        </div>
+      </div>
+      <div id="booksGrid" class="books-grid"></div>
+    </div>
+
+    <!-- CART & CHECKOUT VIEW (Customer Only) -->
+    <div id="view-cart" class="hidden">
+      <div class="card">
+        <h2>Shopping Cart</h2>
+        <table>
+          <thead><tr><th>ISBN</th><th>Book Title</th><th>Price per Unit</th><th>Quantity</th><th>Subtotal</th><th>Action</th></tr></thead>
+          <tbody id="cartBody"></tbody>
+        </table>
+        <h3 id="cartTotal">Total: $0.00</h3>
+      </div>
+
+      <div id="checkoutCard" class="card">
+        <h2>Checkout — Payment Details (Simulated)</h2>
+        <p style="font-size:13px;color:#475569;margin-top:0;">Demo only — do not enter real card details. Validates 16-digit Luhn credit card number and non-expired MM/YY date (e.g., 4532015112830366, 08/29).</p>
+        <div class="form-grid">
+          <input id="ccNumber" placeholder="Card Number (16 digits)" maxlength="19" />
+          <input id="ccExpiry" placeholder="Expiry Date (MM/YY)" maxlength="5" />
+        </div>
+        <button class="btn btn-success" id="payBtn" onclick="checkout()">PAY $0.00</button>
+      </div>
+
+      <div id="checkoutSuccess" class="card hidden" style="text-align:center;">
+        <h2 style="color:#16a34a;">Thank you for your purchase!</h2>
+        <p id="checkoutSummary"></p>
+        <button class="btn" onclick="showView('home')">BACK TO CATALOG</button>
+      </div>
+    </div>
+
+    <!-- MY ORDERS VIEW (Customer Only) -->
+    <div id="view-orders" class="card hidden">
+      <h2>My Orders</h2>
+      <div id="ordersList"></div>
+    </div>
+
+    <!-- PROFILE VIEW -->
+    <div id="view-profile" class="hidden">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Personal Information</h2>
+          <div class="stack">
+            <input id="pFirst" placeholder="First Name" />
+            <input id="pLast" placeholder="Last Name" />
+            <input id="pEmail" placeholder="Email" />
+            <input id="pPhone" placeholder="Phone Number" />
+            <input id="pAddress" placeholder="Shipping Address" />
+            <button class="btn" onclick="updateProfile()">UPDATE PROFILE</button>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Change Password</h2>
+          <div class="stack">
+            <input id="newPass" type="password" placeholder="New Password (min 6 chars)" />
+            <input id="confirmPass" type="password" placeholder="Confirm New Password" />
+            <button class="btn" onclick="updatePassword()">UPDATE PASSWORD</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADMIN DASHBOARD VIEW -->
+    <div id="view-admin" class="card hidden">
+      <h2 style="margin-top:0;">Admin Dashboard</h2>
+      <div class="admin-tabs">
+        <button class="admin-tab active" onclick="showAdminTab('books', this)">MANAGE BOOKS</button>
+        <button class="admin-tab" onclick="showAdminTab('publishers', this)">MANAGE PUBLISHERS</button>
+        <button class="admin-tab" onclick="showAdminTab('puborders', this)">PUBLISHER ORDERS</button>
+        <button class="admin-tab" onclick="showAdminTab('reports', this)">REPORTS</button>
+      </div>
+
+      <!-- ADMIN: MANAGE BOOKS -->
+      <div id="admin-books" class="admin-panel">
+        <h3>Add New Book</h3>
+        <div class="form-grid">
+          <input id="aIsbn" placeholder="ISBN *" />
+          <input id="aTitle" placeholder="Title *" />
+          <select id="aPublisher"></select>
+          <input id="aYear" type="number" min="1450" max="2100" step="1" placeholder="Year *" value="2026" />
+          <input id="aPrice" type="number" min="0.01" max="99999999.99" step="0.01" placeholder="Price *" />
+          <select id="aCategory">
+            <option value="Science">Science</option><option value="Art">Art</option>
+            <option value="Religion">Religion</option><option value="History">History</option>
+            <option value="Geography">Geography</option>
+          </select>
+          <input id="aStock" type="number" min="0" max="2147483647" step="1" placeholder="Stock *" value="15" />
+          <input id="aThreshold" type="number" min="0" max="2147483647" step="1" placeholder="Threshold *" value="5" />
+          <input id="aAuthors" placeholder="Authors (comma separated) *" />
+        </div>
+        <button class="btn btn-success" onclick="addBook()">ADD BOOK</button>
+
+        <hr />
+        <h3>Search Books to Modify</h3>
+        <div class="search-bar" style="margin-bottom:12px;">
+          <select id="adminSearchField" style="max-width:180px;">
+            <option value="all">All Fields</option>
+            <option value="isbn">ISBN</option>
+            <option value="title">Title</option>
+            <option value="author">Author</option>
+            <option value="publisher">Publisher</option>
+            <option value="year">Publication Year</option>
+            <option value="price">Max Price</option>
+          </select>
+          <input id="adminSearchQuery" placeholder="Search by ISBN, title, author, or publisher..." />
+          <select id="adminSearchCategory" style="max-width:160px;">
+            <option value="">All Categories</option>
+            <option value="Science">Science</option><option value="Art">Art</option>
+            <option value="Religion">Religion</option><option value="History">History</option>
+            <option value="Geography">Geography</option>
+          </select>
+          <button class="btn" onclick="loadAdminBooks()">SEARCH</button>
+          <button class="btn btn-secondary" onclick="resetAdminBookSearch()">RESET</button>
+        </div>
+
+        <h3>Modify Existing Book / Update Stock</h3>
+        <div class="form-grid">
+          <input id="eIsbn" placeholder="ISBN (click EDIT below)" readonly style="background:#f1f5f9;" />
+          <input id="eTitle" placeholder="Title" />
+          <select id="ePublisher"></select>
+          <input id="eYear" type="number" min="1450" max="2100" step="1" placeholder="Year" />
+          <input id="ePrice" type="number" min="0.01" max="99999999.99" step="0.01" placeholder="Price" />
+          <select id="eCategory">
+            <option value="Science">Science</option><option value="Art">Art</option>
+            <option value="Religion">Religion</option><option value="History">History</option>
+            <option value="Geography">Geography</option>
+          </select>
+          <input id="eStock" type="number" min="0" max="2147483647" step="1" placeholder="Stock" />
+          <input id="eThreshold" type="number" min="0" max="2147483647" step="1" placeholder="Threshold" />
+          <input id="eAuthors" placeholder="Authors (comma separated)" />
+        </div>
+        <button class="btn" onclick="updateBook()">UPDATE BOOK</button>
+
+        <table>
+          <thead><tr><th>ISBN</th><th>Title</th><th>Authors</th><th>Publisher</th><th>Category</th><th>Year</th><th>Price</th><th>Stock</th><th>Threshold</th><th>Action</th></tr></thead>
+          <tbody id="adminBooksBody"></tbody>
+        </table>
+      </div>
+
+      <!-- ADMIN: MANAGE PUBLISHERS -->
+      <div id="admin-publishers" class="admin-panel hidden">
+        <h3>Add New Publisher</h3>
+        <div class="form-grid">
+          <input id="pubName" placeholder="Publisher Name *" />
+          <input id="pubAddress" placeholder="Address *" />
+          <input id="pubPhone" placeholder="Phone *" />
+        </div>
+        <button class="btn btn-success" onclick="addPublisher()">ADD PUBLISHER</button>
+        <table>
+          <thead><tr><th>ID</th><th>Name</th><th>Address</th><th>Phone</th></tr></thead>
+          <tbody id="publishersBody"></tbody>
+        </table>
+      </div>
+
+      <!-- ADMIN: PUBLISHER ORDERS -->
+      <div id="admin-puborders" class="admin-panel hidden">
+        <h3>Publisher Replenishment Orders</h3>
+        <table>
+          <thead><tr><th>Order ID</th><th>Book ISBN</th><th>Title</th><th>Publisher</th><th>Qty</th><th>Order Date</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody id="pubOrdersBody"></tbody>
+        </table>
+      </div>
+
+      <!-- ADMIN: FALL 2026 REPORTS -->
+      <div id="admin-reports" class="admin-panel hidden">
+        <h3>1. Total Sales Within a Specific Time Period</h3>
+        <div class="form-grid">
+          <input id="rStartDate" type="date" />
+          <input id="rEndDate" type="date" />
+          <button class="btn" onclick="runSalesPeriodReport()">GENERATE</button>
+        </div>
+        <div id="repSalesPeriod"></div>
+
+        <hr />
+        <h3>2. Top 5 Customers (Last 3 Months)</h3>
+        <button class="btn" onclick="runTopCustomersReport()">LOAD TOP 5 CUSTOMERS</button>
+        <div id="repTopCustomers"></div>
+
+        <hr />
+        <h3>3. Top 3 Selling Books in a Specific Category</h3>
+        <div class="form-grid">
+          <select id="rCategory">
+            <option value="Science">Science</option><option value="Art">Art</option>
+            <option value="Religion">Religion</option><option value="History">History</option>
+            <option value="Geography">Geography</option>
+          </select>
+          <button class="btn" onclick="runTopBooksReport()">GENERATE</button>
+        </div>
+        <div id="repTopBooks"></div>
+
+        <hr />
+        <h3>4. Total Number of Times a Specific Book Has Been Ordered</h3>
+        <div class="form-grid">
+          <input id="rIsbn" placeholder="Book ISBN" value="978-0133970777" />
+          <button class="btn" onclick="runBookOrdersCountReport()">CHECK</button>
+        </div>
+        <div id="repBookOrdersCount"></div>
+
+        <hr />
+        <h3>5. Pending (Unconfirmed) Publisher Orders</h3>
+        <button class="btn" onclick="runPendingOrdersReport()">LOAD PENDING ORDERS</button>
+        <div id="repPendingOrders"></div>
+      </div>
+    </div>
+  </div>
+  <script src="validation.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

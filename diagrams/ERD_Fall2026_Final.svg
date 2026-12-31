@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="1610" viewBox="-40 -30 2480 1610"><rect x="-40" y="-30" width="2480" height="1610" fill="#fff"/>
+<text x="1200.0" y="44" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" fill="#19365a" >BOOKSHOP — Conceptual Entity–Relationship Diagram (Chen notation)</text>
+<text x="1200.0" y="86" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="normal" fill="#263548" >Rectangles = entities  •  diamonds = relationships  •  ovals = attributes  •  underlined = key  •  double oval = multivalued  •  dashed oval = derived</text>
+<polyline points="260,440 650,540" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1078.51,655.81 648.51,545.81" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1081.49,644.19 651.49,534.19" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="260,440 260,790" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="254.00,1130.00 254.00,790.00" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="266.00,1130.00 266.00,790.00" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="258.51,1124.19 648.51,1024.19" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="261.49,1135.81 651.49,1035.81" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1080,650 650,1030" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1900,330 1900,510" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1924.06,720.85 1894.06,510.85" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1935.94,719.15 1905.94,509.15" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1080,650 1500,705" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1930,720 1500,705" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1080,650 1500,1100" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1930,1200 1500,1100" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1900,330 2350,330 2350,900 2320,965" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1930.00,1194.00 2344.00,1194.00 2344.00,1021.53 2314.73,967.87" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="1930.00,1206.00 2356.00,1206.00 2356.00,1018.47 2325.27,962.13" fill="none" stroke="#375977" stroke-width="3" stroke-linejoin="round" />
+<polyline points="260,440 180,200" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="260,440 390,200" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="260,440 100,340" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="260,440 490,340" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1080,650 715,290" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1080,650 900,215" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1080,650 1110,215" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1080,650 1350,245" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1080,650 1410,450" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1080,650 790,750" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1080,650 930,905" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1080,650 1200,905" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="260,1130 115,1000" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="260,1130 408,1000" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="260,1130 140,1355" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="260,1130 395,1355" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1900,330 1635,140" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1900,330 1840,140" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1900,330 2040,140" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1900,330 2240,140" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1900,330 1650,260" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1900,330 1655,395" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1900,330 2180,235" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1900,330 2190,400" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1900,330 2200,500" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1930,720 2195,620" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1930,720 2195,780" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1500,705 1500,570" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1500,705 1500,850" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1500,1100 1370,1270" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1500,1100 1460,1370" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1930,1200 1950,1035" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1930,1200 1735,1390" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1930,1200 1950,1410" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1930,1200 2195,1390" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1930,1200 2150,1100" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="1930,1200 2210,1288" fill="none" stroke="#77879a" stroke-width="2.4" stroke-linejoin="round" />
+<rect x="160.0" y="408.0" width="200" height="64" fill="#e8eff7" stroke="#19365a" stroke-width="3"/>
+<text x="260" y="440" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#19365a" >PUBLISHER</text>
+<rect x="995.0" y="618.0" width="170" height="64" fill="#e8eff7" stroke="#19365a" stroke-width="3"/>
+<text x="1080" y="650" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#19365a" >BOOK</text>
+<rect x="125.0" y="1098.0" width="270" height="64" fill="#e8eff7" stroke="#19365a" stroke-width="3"/>
+<text x="260" y="1130" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#19365a" >PUBLISHER ORDER</text>
+<rect x="1815.0" y="298.0" width="170" height="64" fill="#e8eff7" stroke="#19365a" stroke-width="3"/>
+<text x="1900" y="330" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#19365a" >USER</text>
+<rect x="1807.5" y="688.0" width="245" height="64" fill="#e8eff7" stroke="#19365a" stroke-width="3"/>
+<text x="1930" y="720" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#19365a" >SHOPPING CART</text>
+<rect x="1787.5" y="1168.0" width="285" height="64" fill="#e8eff7" stroke="#19365a" stroke-width="3"/>
+<text x="1930" y="1200" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#19365a" >CUSTOMER ORDER</text>
+<polygon points="650,492.0 746.0,540 650,588.0 554.0,540" fill="#f0f5f8" stroke="#315f83" stroke-width="3"/>
+<text x="650" y="540" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#244763" >PUBLISHES</text>
+<polygon points="260,742.5 355.0,790 260,837.5 165.0,790" fill="#f0f5f8" stroke="#315f83" stroke-width="3"/>
+<text x="260" y="790" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#244763" >SUPPLIES</text>
+<polygon points="650,976.0 760.0,1030 650,1084.0 540.0,1030" fill="#f0f5f8" stroke="#315f83" stroke-width="3"/>
+<text x="650" y="1030" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#244763" >REPLENISHES</text>
+<polygon points="1900,465.0 1977.5,510 1900,555.0 1822.5,510" fill="#f0f5f8" stroke="#315f83" stroke-width="3"/>
+<text x="1900" y="510" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#244763" >OWNS</text>
+<polygon points="1500,649.0 1615.0,705 1500,761.0 1385.0,705" fill="#f0f5f8" stroke="#315f83" stroke-width="3"/>
+<text x="1500" y="705" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#244763" >CART CONTAINS</text>
+<polygon points="1500,1042.0 1642.5,1100 1500,1158.0 1357.5,1100" fill="#f0f5f8" stroke="#315f83" stroke-width="3"/>
+<text x="1500" y="1100" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#244763" >PURCHASE INCLUDES</text>
+<polygon points="2320,920.0 2392.5,965 2320,1010.0 2247.5,965" fill="#f0f5f8" stroke="#315f83" stroke-width="3"/>
+<text x="2320" y="965" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#244763" >PLACES</text>
+<ellipse cx="180" cy="200" rx="97" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="180" y="200" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >publisher id</text>
+<line x1="121.0" y1="212" x2="239.0" y2="212" stroke="#263548" stroke-width="1.8"/>
+<ellipse cx="390" cy="200" rx="88" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="390" y="200" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >name</text>
+<ellipse cx="100" cy="340" rx="94" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="100" y="340" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >address</text>
+<ellipse cx="490" cy="340" rx="85" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="490" y="340" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >phone</text>
+<ellipse cx="715" cy="290" rx="88" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="715" y="290" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >ISBN</text>
+<line x1="690.0" y1="302" x2="740.0" y2="302" stroke="#263548" stroke-width="1.8"/>
+<ellipse cx="900" cy="215" rx="87" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="900" y="215" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >title</text>
+<ellipse cx="1110" cy="215" rx="120" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<ellipse cx="1110" cy="215" rx="113" ry="24" fill="none" stroke="#50657c" stroke-width="2.3"/>
+<text x="1110" y="215" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >author (1..N)</text>
+<ellipse cx="1350" cy="245" rx="126" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1350" y="245" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >publication year</text>
+<ellipse cx="1410" cy="450" rx="80" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1410" y="450" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >price</text>
+<ellipse cx="790" cy="750" rx="100" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="790" y="750" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >category</text>
+<ellipse cx="930" cy="905" rx="123" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="930" y="905" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >stock quantity</text>
+<ellipse cx="1200" cy="905" rx="104" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1200" y="905" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >threshold</text>
+<ellipse cx="115" cy="1000" rx="89" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="115" y="1000" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >order id</text>
+<line x1="75.5" y1="1012" x2="154.5" y2="1012" stroke="#263548" stroke-width="1.8"/>
+<ellipse cx="408" cy="1000" rx="94" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="408" y="1000" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >quantity</text>
+<ellipse cx="140" cy="1355" rx="105" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="140" y="1355" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >order date</text>
+<ellipse cx="395" cy="1355" rx="82" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="395" y="1355" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >status</text>
+<ellipse cx="1635" cy="140" rx="88" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1635" y="140" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >user id</text>
+<line x1="1600.5" y1="152" x2="1669.5" y2="152" stroke="#263548" stroke-width="1.8"/>
+<ellipse cx="1840" cy="140" rx="94" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1840" y="140" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >username</text>
+<ellipse cx="2040" cy="140" rx="88" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2040" y="140" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >password</text>
+<ellipse cx="2240" cy="140" rx="75" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2240" y="140" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >role</text>
+<ellipse cx="1650" cy="260" rx="106" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1650" y="260" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >first name</text>
+<ellipse cx="1655" cy="395" rx="103" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1655" y="395" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >last name</text>
+<ellipse cx="2180" cy="235" rx="86" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2180" y="235" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >email</text>
+<ellipse cx="2190" cy="400" rx="88" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2190" y="400" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >phone</text>
+<ellipse cx="2200" cy="500" rx="139" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2200" y="500" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >shipping address</text>
+<ellipse cx="2195" cy="620" rx="84" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2195" y="620" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >cart id</text>
+<line x1="2162.5" y1="632" x2="2227.5" y2="632" stroke="#263548" stroke-width="1.8"/>
+<ellipse cx="2195" cy="780" rx="102" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2195" y="780" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >created at</text>
+<ellipse cx="1500" cy="570" rx="96" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1500" y="570" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >quantity</text>
+<ellipse cx="1500" cy="850" rx="92" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1500" y="850" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >added at</text>
+<ellipse cx="1370" cy="1270" rx="96" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1370" y="1270" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >quantity</text>
+<ellipse cx="1460" cy="1370" rx="140" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1460" y="1370" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >price at purchase</text>
+<ellipse cx="1950" cy="1035" rx="92" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1950" y="1035" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >order id</text>
+<line x1="1910.5" y1="1047" x2="1989.5" y2="1047" stroke="#263548" stroke-width="1.8"/>
+<ellipse cx="1735" cy="1390" rx="105" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="1735" y="1390" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >order date</text>
+<ellipse cx="1950" cy="1410" rx="108" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="1950" y="1410" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >total price</text>
+<ellipse cx="2195" cy="1390" rx="82" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2195" y="1390" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >status</text>
+<ellipse cx="2150" cy="1100" rx="103" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2150" y="1100" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >card last 4</text>
+<ellipse cx="2210" cy="1288" rx="109" ry="31" fill="#fff" stroke="#50657c" stroke-width="2.5" />
+<text x="2210" y="1288" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#263548" >card expiry</text>
+<text x="425" y="462" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(0,N)</text>
+<text x="760" y="589" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(1,1)</text>
+<text x="315" y="550" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(0,N)</text>
+<text x="315" y="900" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(1,1)</text>
+<text x="414" y="1059" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(1,1)</text>
+<text x="746" y="919" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(0,N)</text>
+<text x="1951" y="411" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(0,1)</text>
+<text x="1951" y="614" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(1,1)</text>
+<text x="1238" y="644" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(0,N)</text>
+<text x="1725" y="693" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(0,N)</text>
+<text x="1280" y="801" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(0,N)</text>
+<text x="1740" y="1139" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(0,N)*</text>
+<text x="2290" y="305" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(0,N)</text>
+<text x="2300" y="1166" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#244763" stroke="#fff" stroke-width="7" paint-order="stroke">(1,1)</text>
+<text x="1200.0" y="1496" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="normal" fill="#40526a" >Single line = partial participation; double line = total participation. Min–max labels apply to the adjacent entity.</text>
+<text x="1200" y="1530" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#40526a">*Each completed customer order contains at least one book (1,N); a pending order may temporarily be empty (0,N).</text>
+</svg>

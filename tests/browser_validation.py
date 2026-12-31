@@ -1,0 +1,82 @@
+"""UI validation and visible feedback in a real Chromium viewport on fresh demo DB."""
+import os
+from pathlib import Path
+from playwright.sync_api import sync_playwright, expect
+BASE=os.getenv('TEST_BASE_URL','http://localhost:3000')
+OUT=Path(os.getenv('SCREENSHOT_DIR',str(Path(__file__).resolve().parents[1]/'screenshots')))
+n=0
+def passed(s):
+ global n
+ n+=1
+ print('PASS: '+s,flush=True)
+with sync_playwright() as w:
+ browser=w.chromium.launch(executable_path=os.getenv('CHROMIUM_EXECUTABLE','/usr/bin/chromium'),headless=True,args=['--no-sandbox','--disable-dev-shm-usage','--no-zygote','--disable-gpu'])
+ p=browser.new_page(viewport={'width':1100,'height':720})
+ errors=[]
+ p.on('pageerror',lambda e:errors.append(str(e)))
+ p.goto(BASE,wait_until='networkidle')
+ def fill(d):
+  for id,value in d.items():p.locator('#'+id).fill(value)
+ def click(s,scope=None):
+  (scope or p).get_by_role('button',name=s,exact=True).click()
+ def invalid(field,message,label):
+  expect(p.locator('#toast')).to_be_visible()
+  expect(p.locator('#toast')).to_contain_text(message)
+  expect(p.locator('#'+field)).to_have_attribute('aria-invalid','true')
+  box=p.locator('#toast').bounding_box()
+  assert box and 0<=box['y'] and box['y']+box['height']<=720
+  passed(label)
+ def login(u,pw):
+  fill({'loginUser':u,'loginPass':pw});click('LOGIN');expect(p.locator('#navLinks')).to_be_visible()
+ click('LOGIN');invalid('loginUser','username','Login empty field feedback')
+ p.get_by_text('Register here',exact=True).click()
+ fill({'regUser':'ui_validation','regPass':'123456','regFirst':'Test','regLast':'User','regEmail':'bad','regPhone':'01000000000','regAddress':'Test street'})
+ click('REGISTER');invalid('regEmail','valid email','Registration invalid email')
+ fill({'regEmail':'ui_validation@example.test','regPhone':'abc'})
+ click('REGISTER');invalid('regPhone','valid phone','Registration invalid phone')
+ p.get_by_text('Back to Login',exact=True).click()
+ login('admin','admin123')
+ expect(p.locator('#adminBooksBody tr')).to_have_count(16)
+ fill({'aIsbn':'978-0000000042','aTitle':'UI validation book','aYear':'24000','aPrice':'25','aStock':'10','aThreshold':'3','aAuthors':'Test Author'})
+ click('ADD BOOK');invalid('aYear','between 1450 and 2100','Invalid year visibly rejected on add')
+ p.wait_for_timeout(4700)
+ expect(p.locator('#toast')).to_be_visible()
+ passed('Error remains visible after timeout')
+ p.screenshot(path=str(OUT/'16_validation_year.png'),animations='disabled')
+ fill({'aYear':'2026','aPrice':'-1'});click('ADD BOOK');invalid('aPrice','Price must','Negative price feedback')
+ fill({'aPrice':'25','aStock':'-1'});click('ADD BOOK');invalid('aStock','non-negative','Negative stock feedback')
+ fill({'aStock':'10','aThreshold':'1.5'});click('ADD BOOK');invalid('aThreshold','non-negative integer','Fractional threshold feedback')
+ fill({'aThreshold':'3','aAuthors':''});click('ADD BOOK');invalid('aAuthors','at least one author','Missing author feedback')
+ fill({'aAuthors':'Test Author','aIsbn':'bad'});click('ADD BOOK');invalid('aIsbn','ISBN-10 or ISBN-13','ISBN format feedback')
+ expect(p.locator('#adminBooksBody tr')).to_have_count(16)
+ fill({'aIsbn':'978-0000000042'});click('ADD BOOK');expect(p.locator('#adminBooksBody tr')).to_have_count(17);passed('Corrected book saved once')
+ p.locator('#adminBooksBody tr').filter(has_text='UI validation book').get_by_role('button',name='EDIT').click()
+ fill({'eYear':'24000'});click('UPDATE BOOK');invalid('eYear','between 1450 and 2100','Edit validation visible while scrolled')
+ fill({'eYear':'2026'})
+ p.locator('#adminSearchField').select_option('year');fill({'adminSearchQuery':'24000'})
+ click('SEARCH',p.locator('#admin-books'));invalid('adminSearchQuery','between 1450 and 2100','Admin invalid search feedback')
+ click('MANAGE PUBLISHERS')
+ fill({'pubName':'Test','pubAddress':'Test address','pubPhone':'abc'});click('ADD PUBLISHER');invalid('pubPhone','valid publisher phone','Publisher invalid phone feedback')
+ click('REPORTS')
+ fill({'rStartDate':'2026-12-31','rEndDate':'2026-01-01'})
+ p.locator('#admin-reports').get_by_role('button',name='GENERATE',exact=True).nth(0).click()
+ invalid('rEndDate','cannot be before','Reversed report dates feedback')
+ fill({'rIsbn':'oops'});click('CHECK');invalid('rIsbn','valid ISBN','Report ISBN feedback')
+ click('LOGOUT');expect(p.locator('#view-login')).to_be_visible()
+ login('marc','marc123')
+ p.locator('#searchField').select_option('price');fill({'searchQuery':'-20'})
+ click('SEARCH',p.locator('#view-home'));invalid('searchQuery','non-negative maximum price','Customer invalid search feedback')
+ click('RESET',p.locator('#view-home'))
+ p.locator('.book-card').first.get_by_role('button',name='ADD TO CART').click()
+ expect(p.locator('#cartBadge')).to_have_text('1')
+ p.locator('#navCartBtn').click()
+ fill({'ccNumber':'1111111111111111','ccExpiry':'08/29'})
+ p.locator('#payBtn').click();invalid('ccNumber','Invalid credit card','Checkout invalid card feedback')
+ fill({'ccNumber':'4532015112830366','ccExpiry':'01/20'})
+ p.locator('#payBtn').click();invalid('ccExpiry','expired','Checkout expired card feedback')
+ click('PROFILE')
+ fill({'pEmail':'bad'});click('UPDATE PROFILE');invalid('pEmail','valid email','Profile invalid email feedback')
+ fill({'newPass':'newpass123','confirmPass':'wrong'});click('UPDATE PASSWORD');invalid('confirmPass','do not match','Password mismatch feedback')
+ assert not errors,errors;passed('No UI JavaScript errors')
+ browser.close()
+ print(f'All {n} browser validation checks passed.',flush=True)

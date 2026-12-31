@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1530" viewBox="0 0 2400 1530"><rect width="2400" height="1530" fill="#fff"/>
+<text x="1200.0" y="46" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" fill="#19365a" >BOOKSHOP — Relational Database Schema</text>
+<text x="1200.0" y="88" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >PK = primary key   FK = foreign key   UQ = unique constraint  •  Arrows point from child relations to referenced parent relations</text>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#41637e" stroke-width="1.6"/></marker></defs>
+<polyline points="700,247 560,247" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="560,657 610,657 610,224 700,224" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="560,1007 645,1007 645,294 700,294" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="60,1055 30,1055 30,279 60,279" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1260,867 1350,867 1350,245 1440,245" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="980,1100 980,971" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="700,1240 675,1240 675,342 700,342" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1810,650 1810,539" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1810,1100 1810,992" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1440,1241 1390,1241 1390,520 1260,520" fill="none" stroke="#41637e" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="60" y="150" width="500" height="248" fill="#f6f8fa" stroke="#52667c" stroke-width="2.5"/>
+<rect x="60" y="150" width="500" height="60" fill="#19365a"/>
+<text x="78" y="180" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#ffffff" >PUBLISHER</text>
+<text x="78" y="233.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK id INT</text>
+<text x="78" y="280.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >UQ name VARCHAR(150)</text>
+<text x="78" y="327.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >address VARCHAR(255)</text>
+<text x="78" y="374.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >phone VARCHAR(30)</text>
+<rect x="60" y="560" width="500" height="201" fill="#f6f8fa" stroke="#52667c" stroke-width="2.5"/>
+<rect x="60" y="560" width="500" height="60" fill="#19365a"/>
+<text x="78" y="590" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#ffffff" >BOOK_AUTHOR</text>
+<text x="78" y="643.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK/FK book_isbn VARCHAR(20)</text>
+<text x="78" y="690.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK author_name VARCHAR(120)</text>
+<text x="78" y="737.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >Additional authors only</text>
+<rect x="60" y="910" width="500" height="342" fill="#f6f8fa" stroke="#52667c" stroke-width="2.5"/>
+<rect x="60" y="910" width="500" height="60" fill="#19365a"/>
+<text x="78" y="940" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#ffffff" >BOOK_ORDER</text>
+<text x="78" y="993.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK id INT</text>
+<text x="78" y="1040.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#9b4b19" >FK book_isbn VARCHAR(20)</text>
+<text x="78" y="1087.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#9b4b19" >FK publisher_id INT</text>
+<text x="78" y="1134.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >quantity INT = 20</text>
+<text x="78" y="1181.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >order_date DATETIME</text>
+<text x="78" y="1228.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >status ENUM(Pending, Confirmed)</text>
+<rect x="700" y="150" width="560" height="483" fill="#f6f8fa" stroke="#52667c" stroke-width="2.5"/>
+<rect x="700" y="150" width="560" height="60" fill="#19365a"/>
+<text x="718" y="180" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#ffffff" >BOOK</text>
+<text x="718" y="233.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK isbn VARCHAR(20)</text>
+<text x="718" y="280.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#9b4b19" >FK publisher_id INT</text>
+<text x="718" y="327.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >title VARCHAR(200)</text>
+<text x="718" y="374.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >primary_author VARCHAR(120) NOT NULL</text>
+<text x="718" y="421.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >publication_year INT</text>
+<text x="718" y="468.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >price DECIMAL(10,2)</text>
+<text x="718" y="515.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >category ENUM (5 values)</text>
+<text x="718" y="562.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >quantity_in_stock INT</text>
+<text x="718" y="609.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >threshold INT</text>
+<rect x="700" y="770" width="560" height="201" fill="#f6f8fa" stroke="#52667c" stroke-width="2.5"/>
+<rect x="700" y="770" width="560" height="60" fill="#19365a"/>
+<text x="718" y="800" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#ffffff" >SHOPPING_CART</text>
+<text x="718" y="853.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK id INT</text>
+<text x="718" y="900.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#9b4b19" >FK/UQ user_id INT</text>
+<text x="718" y="947.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >created_at DATETIME</text>
+<rect x="700" y="1100" width="560" height="248" fill="#f6f8fa" stroke="#52667c" stroke-width="2.5"/>
+<rect x="700" y="1100" width="560" height="60" fill="#19365a"/>
+<text x="718" y="1130" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#ffffff" >CART_ITEM</text>
+<text x="718" y="1183.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK/FK cart_id INT</text>
+<text x="718" y="1230.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK/FK book_isbn VARCHAR(20)</text>
+<text x="718" y="1277.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >quantity INT</text>
+<text x="718" y="1324.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >added_at DATETIME</text>
+<rect x="1440" y="150" width="740" height="389" fill="#f6f8fa" stroke="#52667c" stroke-width="2.5"/>
+<rect x="1440" y="150" width="740" height="60" fill="#19365a"/>
+<text x="1458" y="180" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#ffffff" >USER</text>
+<text x="1458" y="233.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK id INT</text>
+<text x="1458" y="280.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >UQ username VARCHAR(50)</text>
+<text x="1458" y="327.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >password VARCHAR(255)</text>
+<text x="1458" y="374.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >first_name VARCHAR(60), last_name VARCHAR(60)</text>
+<text x="1458" y="421.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >UQ email VARCHAR(120)</text>
+<text x="1458" y="468.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >phone VARCHAR(30), shipping_address VARCHAR(255)</text>
+<text x="1458" y="515.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >role ENUM(Admin, Customer)</text>
+<rect x="1440" y="650" width="740" height="342" fill="#f6f8fa" stroke="#52667c" stroke-width="2.5"/>
+<rect x="1440" y="650" width="740" height="60" fill="#19365a"/>
+<text x="1458" y="680" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#ffffff" >CUSTOMER_ORDER</text>
+<text x="1458" y="733.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK id INT</text>
+<text x="1458" y="780.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#9b4b19" >FK user_id INT</text>
+<text x="1458" y="827.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >order_date DATETIME</text>
+<text x="1458" y="874.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >total_price DECIMAL(10,2)</text>
+<text x="1458" y="921.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >status ENUM(Pending, Completed, Cancelled)</text>
+<text x="1458" y="968.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >cc_last4 CHAR(4), cc_expiry VARCHAR(7)</text>
+<rect x="1440" y="1100" width="740" height="201" fill="#f6f8fa" stroke="#52667c" stroke-width="2.5"/>
+<rect x="1440" y="1100" width="740" height="60" fill="#19365a"/>
+<text x="1458" y="1130" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#ffffff" >ORDER_ITEM</text>
+<text x="1458" y="1183.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK/FK order_id INT</text>
+<text x="1458" y="1230.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#225c9b" >PK/FK book_isbn VARCHAR(20)</text>
+<text x="1458" y="1277.5" text-anchor="start" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" fill="#263548" >quantity INT, price_at_purchase DECIMAL(10,2)</text>
+<text x="1200.0" y="1480" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="bold" fill="#40526a" >InnoDB (utf8mb4)  |  16 triggers  |  1 view (book_catalog_view)  |  1 function  |  3 stored procedures</text>
+</svg>
